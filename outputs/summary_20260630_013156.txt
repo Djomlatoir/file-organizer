@@ -1,0 +1,7 @@
+ORIGINAL:
+Danas sam instalirao kompletan Al development tack
+Stack ukljucuje Docker, nr LiteLLM, Garant Whisper.
+Suiservis rade lokalno bez placanja API troskova
+
+SAŽETAK:
+Dobrodojeni! Postao si sastavljivim Al development stackom sa Dockerom, LiteLLM i Whisperom. Sada možete koristiti ove nulete za razvoj aplikacije lokalno, bez potrebe za plaćanjem API troskova.
